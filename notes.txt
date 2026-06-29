@@ -1,4 +1,4 @@
-My first Git project
+Hello Git from clone
 Git is awesome !
 duck
 I am working in
